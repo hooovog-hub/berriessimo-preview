@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Berriessimo — Website concepts</title>
+<link rel="icon" href="assets/icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Montserrat,sans-serif;background:#2B1D21;color:#FFF4F0;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;max-width:1200px;margin:0 auto;padding:64px 24px;box-sizing:border-box;width:100%}
+.head{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center;margin-bottom:56px}
+h1{margin:0;font-size:40px;font-weight:600}
+p{margin:0;color:#E4B280;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px}
+a.card{display:block;background:#FFF4F0;color:#411027;text-decoration:none;border-radius:24px;overflow:hidden;transition:transform .2s}
+a.card:hover{transform:translateY(-4px)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.card div{padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card b{font-size:22px;display:block}.card small{font-size:14px;color:#5E4A50;display:block;margin-top:4px}
+.go{width:48px;height:48px;border-radius:50%;background:#7B2548;color:#FFF4F0;display:grid;place-items:center;flex:none;font-size:20px}
+footer{text-align:center;padding:24px;font-size:13px;color:#CDB3A8}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+<img src="assets/logo_light.png" alt="Berriessimo" style="height:48px">
+<h1>Website concepts</h1>
+<p>Two homepage directions for the Berriessimo Shopify store</p>
+</div>
+<div class="grid">
+<a class="card" href="a/"><img src="assets/hero.jpg" alt=""><div><span><b>Option A</b><small>Premium boutique layout</small></span><span class="go">→</span></div></a>
+<a class="card" href="b/"><img src="assets/giftbox.jpg" alt=""><div><span><b>Option B</b><small>Shop-first layout</small></span><span class="go">→</span></div></a>
+</div>
+</main>
+<footer>Concept preview · Not the final store</footer>
+</body>
+</html>
